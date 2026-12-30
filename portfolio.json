@@ -1,6 +1,7 @@
 {
   "title": "Adaptive-StreetLights",
   "description": "Self-adaptive street lighting system that predicts pedestrian density hour-by-hour using a MAPE-K architecture on AWS, dimming lamps ahead of time to save energy.",
+  "summary": "Predicts [hourly foot traffic](person-simple-walk), [brightens or dims street lamps](lightbulb) ahead of time, and [estimates nightly energy use](lightning).",
   "tags": [
     "Python",
     "AWS",
