@@ -15,7 +15,7 @@
 ## 📚 Table of Contents
 
 - [Overview](#overview)
-- [☁️ The Cloud System](#-the-cloud-system)
+- [☁️ The Cloud System](#%EF%B8%8F-the-cloud-system)
 - [🔌 The Actuator System](#-the-actuatorphysical-system-prototype)
 
 ---
@@ -24,7 +24,7 @@
 
 Conventional street lighting runs at full power all night, burning energy nobody is using. This project takes a **proactive** rather than **reactive** approach: instead of waiting for a motion sensor to trip, it **predicts** how many pedestrians will be on each stretch of street, hour by hour, and sets each lamp to one of three states ahead of time:
 
-| State | Brightness | Power draw |
+| State | Brightness / power | When used |
 | :--- | :--- | :--- |
 | 🔆 `high` | 125% | high-traffic stretches |
 | 💡 `regular` | 100% | normal traffic |
